@@ -4034,7 +4034,3 @@ Our GraphRAG system provides **multi-layered interpretability** through:
 
 This comprehensive interpretability approach addresses the critical need for **transparent, verifiable AI in healthcare**, enabling medical professionals to validate system reasoning and make informed decisions.
 
-
-5. van der Maaten, L., & Hinton, G. (2008). Visualizing data using t-SNE. *JMLR*, 9(86), 2579-2605.
-
-6. Selvaraju, R. R., et al. (2017). Grad-CAM: Visual explanations from deep networks via gradient-based localization. *ICCV 2017*.
