@@ -1,4 +1,4 @@
-# GraphRAG for Medical Data Mining
+# GraphRAG for Medical Recommendation System
 
 **AI-Powered Medical Knowledge Retrieval and Analysis System**
 
