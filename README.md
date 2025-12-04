@@ -9,7 +9,7 @@
 ## Authors
 - **Abhishek Darji(019113471)** - Data Collection & Preprocessing
 - **Kalhar Patel(019140511)** - Graph Construction & RAG Pipeline & Deployment
-- **Parth Maradia()** - Model Evaluation & Visualization & Frontend Development
+- **Parth Maradia(019104527)** - Model Evaluation & Visualization & Frontend Development
 
 **Course:** CMPE 256 - Recommendation System | **Institution:** San Jose State University | **Date:** December 2025
 
